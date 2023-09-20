@@ -1,4 +1,5 @@
-# Welcome to the HaxeGJClient wiki!
+Thanks for your trust in this tool for your game/FNF mod, hope it'll be very useful for ya.<br>
+In this page you will found some useful information about how to use this client and its commands.<br><br>
+This is getting updated constantly, so stay tuned about every update this gets :)<br><br>
 
-In this page you will found some useful information about how to use this client and its commands. <br>
-Thanks for your trust in this tool for your game/FNF mod, hope it'll be useful for ya
+Current HaxeGJClient version: v4.0.0 (API v1.2)
