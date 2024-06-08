@@ -11,5 +11,5 @@ When you're about to implement the `GJClient.hx` in your game/FNF Mod, you need 
 1. Open the Command Prompt and type `haxelib install HaxeGJClient`.
 2. Once the process is done, go to the `project.xml` file of your game/FNF Mod and type
 ```xml
-<haxelib name="HaxeGJClient" if="desktop" />
+<haxelib name="HaxeGJClient" />
 ```
