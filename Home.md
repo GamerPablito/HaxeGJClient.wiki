@@ -3,4 +3,4 @@ In this page you will found some useful information about how to use this client
 
 This is getting updated constantly, so stay tuned about every update this gets :)<br>
 
-Current version: v4.0.0 (API v1.2)
+Current version: v6.1.2 (API v1.2)
